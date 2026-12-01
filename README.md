@@ -18,8 +18,6 @@
 - [horizonwiki/fire](https://github.com/horizonwiki/fire) - last activity: 2026-11-17
 - [Itz-Agasta/metrocity](https://github.com/Itz-Agasta/metrocity) - last activity: 2026-11-17
 - [nyxxbit/discord-quest-completer](https://github.com/nyxxbit/discord-quest-completer) - last activity: 2026-11-17
-- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) - last activity: 2026-10-31
-- [morluto/rea](https://github.com/morluto/rea) - last activity: 2026-10-31
 
 
 ### 🚀 Pinned Repositories
@@ -48,7 +46,7 @@
 - 🤝 Following: 5
 
 ---
-✨ Last updated: 2026-11-30 07:47:42 UTC
+✨ Last updated: 2026-12-01 01:43:08 UTC
 
 <!--
 **Ian-bug/Ian-bug** is a ✨ _special_ ✨ repository because its
